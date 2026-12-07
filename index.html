@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Eslam Halim Elsharapasey - AI Engineer & Machine Learning Specialist Portfolio" />
+  <meta name="keywords" content="Eslam Halim, AI Engineer, Machine Learning, Deep Learning, Computer Vision, NLP, IoT, Egypt, Portfolio" />
+  <meta name="author" content="Eslam Halim Elsharapasey" />
+  <title>Eslam Halim | AI Engineer Portfolio</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans, JetBrains Mono & Cairo (for Arabic) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- FontAwesome 6 Icons & Devicon Official Logos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-theme="dark">
+  <!-- Subtle ambient glow overlay -->
+  <div class="bg-stars" aria-hidden="true"></div>
+
+  <!-- Header / Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" aria-label="Eslam Halim Home">
+        <span class="logo-code">&lt;EH /&gt;</span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active" data-i18n="nav.home">Home</a>
+        <a href="#about" class="nav-link" data-i18n="nav.about">About</a>
+        <a href="#education" class="nav-link" data-i18n="nav.education">Education</a>
+        <a href="#skills" class="nav-link" data-i18n="nav.skills">Skills</a>
+        <a href="#experience" class="nav-link" data-i18n="nav.experience">Experience</a>
+        <a href="#services" class="nav-link" data-i18n="nav.services">Services</a>
+        <a href="#projects" class="nav-link" data-i18n="nav.projects">Projects</a>
+        <a href="#achievements" class="nav-link" data-i18n="nav.achievements">Achievements</a>
+        <a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="nav-controls">
+        <div class="settings-wrapper">
+          <button class="nav-icon-btn" id="settings-btn" title="Appearance Settings" aria-label="Appearance Settings" aria-expanded="false" aria-controls="settings-panel">
+            <i class="fa-solid fa-gear"></i>
+          </button>
+
+          <!-- Interactive Settings Popover -->
+          <div class="settings-panel" id="settings-panel" role="dialog" aria-label="Appearance Settings">
+            <div class="settings-header">
+              <span data-i18n="settings.title">Appearance</span>
+              <button class="settings-close" id="settings-close" aria-label="Close Settings">
+                <i class="fa-solid fa-xmark"></i>
+              </button>
+            </div>
+            <div class="settings-group">
+              <span class="settings-label" data-i18n="settings.theme">Theme Mode</span>
+              <div class="theme-switch-row">
+                <button class="theme-opt active" data-set-theme="dark">
+                  <i class="fa-solid fa-moon"></i> <span data-i18n="settings.dark">Dark</span>
+                </button>
+                <button class="theme-opt" data-set-theme="light">
+                  <i class="fa-solid fa-sun"></i> <span data-i18n="settings.light">Light</span>
+                </button>
+              </div>
+            </div>
+            <div class="settings-group">
+              <span class="settings-label" data-i18n="settings.accent">Accent Color</span>
+              <div class="accent-dots">
+                <button class="accent-dot active" data-accent="violet" style="--dot-color: #703bf7;" aria-label="Violet Accent"></button>
+                <button class="accent-dot" data-accent="cyan" style="--dot-color: #06b6d4;" aria-label="Cyan Accent"></button>
+                <button class="accent-dot" data-accent="emerald" style="--dot-color: #10b981;" aria-label="Emerald Accent"></button>
+                <button class="accent-dot" data-accent="rose" style="--dot-color: #f43f5e;" aria-label="Rose Accent"></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button class="lang-toggle-btn" id="lang-toggle" title="Switch Language" aria-label="Switch Language">
+          <span id="lang-text">AR</span>
+        </button>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation" aria-expanded="false">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 1. Hero Section -->
+  <section class="hero-section" id="home">
+    <div class="container hero-grid">
+      <!-- Left Hero Info -->
+      <div class="hero-left">
+        <div class="terminal-badge">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="terminal-path">~/eslam-halim</span>
+        </div>
+
+        <h4 class="hero-greeting" data-i18n="hero.greeting">HELLO, I'M</h4>
+
+        <h1 class="hero-name">
+          <span data-i18n="hero.firstName">Eslam</span><br />
+          <span class="hero-lastname" data-i18n="hero.lastName">Halim</span>
+        </h1>
+
+        <div class="typewriter-container">
+          <span class="typewriter-static" data-i18n="hero.iam">I'm </span>
+          <span class="typewriter-dynamic" id="typewriter"></span>
+        </div>
+
+        <div class="code-quote">
+          <span class="bracket-open">&#123;</span>
+          <p class="quote-text" data-i18n="hero.quote">
+            I don't just train models — I engineer end-to-end intelligent systems where data science meets production AI, deep learning, and embedded IoT.
+          </p>
+          <span class="bracket-close">&#125;</span>
+        </div>
+
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-purple">
+            <i class="fa-solid fa-paper-plane"></i> <span data-i18n="hero.btnContact">Get In Touch</span>
+          </a>
+          <a href="#projects" class="btn btn-outline-purple">
+            <i class="fa-solid fa-compass"></i> <span data-i18n="hero.btnWork">View My Work</span>
+          </a>
+        </div>
+
+        <div class="hero-socials">
+          <a href="https://github.com/EslamHalim20" target="_blank" rel="noopener noreferrer" class="social-sq" title="GitHub" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://linkedin.com/in/eslam-elsharapasey-1a6a94365" target="_blank" rel="noopener noreferrer" class="social-sq" title="LinkedIn" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="https://wa.me/201096751687" target="_blank" rel="noopener noreferrer" class="social-sq" title="WhatsApp" aria-label="WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+          <a href="mailto:eslamelsharapasey1@gmail.com" class="social-sq" title="Email" aria-label="Email">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+        </div>
+
+        <a href="#about" class="scroll-down-hint">
+          <span data-i18n="hero.scrollDown">SCROLL DOWN</span>
+          <i class="fa-solid fa-angles-down"></i>
+        </a>
+      </div>
+
+      <!-- Right Hero Graphic Card -->
+      <div class="hero-right">
+        <div class="profile-card-wrapper">
+          <div class="profile-frame">
+            <img src="assets/hero-photo.jpg" alt="Eslam Halim - AI Engineer" class="profile-img hero-portrait" onerror="this.style.display='none'; document.getElementById('fallback-avatar').style.display='flex';" />
+            <div class="profile-frame-vignette" aria-hidden="true"></div>
+            <div class="profile-inner-art" id="fallback-avatar" style="display: none;">
+              <div class="ai-avatar-circle">
+                <i class="fa-solid fa-brain avatar-main-icon"></i>
+              </div>
+              <div class="profile-badge-tech">
+                <i class="fa-brands fa-python"></i> PyTorch &bull; AI &bull; IoT
+              </div>
+            </div>
+          </div>
+
+          <!-- Floating Code Snippet Card -->
+          <div class="floating-code-card" dir="ltr">
+            <div class="code-line"><span class="c-keyword">class</span> <span class="c-class">AI_Engineer</span> &#123;</div>
+            <div class="code-line indent"><span class="c-prop">name:</span> <span class="c-str">"Eslam"</span>,</div>
+            <div class="code-line indent"><span class="c-prop">role:</span> <span class="c-str">"AI &amp; ML"</span>,</div>
+            <div class="code-line indent"><span class="c-prop">deep_learning:</span> <span class="c-bool">true</span>,</div>
+            <div class="code-line indent"><span class="c-prop">iot_systems:</span> <span class="c-bool">true</span></div>
+            <div class="code-line">&#125;</div>
+          </div>
+
+          <!-- Floating Availability Pill -->
+          <div class="floating-status-pill">
+            <span class="status-indicator"></span>
+            <span data-i18n="hero.available">Available for work</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. About Section ("Story Behind Me") -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="section-title-wrap reveal">
+        <span class="section-badge" data-i18n="about.badge">GET TO KNOW ME</span>
+        <h2 class="section-title" data-i18n="about.title">Story Behind Me</h2>
+        <div class="title-underline"></div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-image-wrapper reveal">
+          <div class="about-photo-card">
+            <img src="assets/about-photo.jpg" alt="Eslam Halim - Delta University Campus" class="about-img" onerror="this.style.display='none'; document.getElementById('fallback-about-art').style.display='flex';" />
+            <div class="about-art-box" id="fallback-about-art" style="display: none;">
+              <i class="fa-solid fa-laptop-code about-bg-icon"></i>
+              <div class="about-art-tag">AI &amp; Machine Learning</div>
+            </div>
+            <div class="exp-floating-badge">
+              <span class="exp-num">2027</span>
+              <span class="exp-text" data-i18n="about.gradYear">Graduation Year</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <h3 class="about-headline" data-i18n="about.role">AI Engineer &amp; Machine Learning Specialist</h3>
+          <p class="about-desc" data-i18n="about.p1">
+            Final-year Artificial Intelligence student at <strong>Delta University for Science and Technology (Faculty of Artificial Intelligence)</strong>.
+            I possess deep, hands-on experience building end-to-end ML and deep learning systems in Python — from raw data cleansing and complex feature engineering to model training, rigorous evaluation, and web deployment.
+          </p>
+          <p class="about-desc" data-i18n="about.p2">
+            Comfortable with both classical ML (XGBoost, Random Forest, SMOTE) and modern deep learning (CNNs, LSTMs, Transformers, EfficientNet, ConvNeXt). What sets my work apart is combining this with embedded systems &amp; IoT (ESP32, C++), bringing a practical, systems-level engineering perspective to real-world AI solutions.
+          </p>
+
+          <div class="about-info-chips">
+            <div class="info-chip">
+              <i class="fa-solid fa-location-dot"></i>
+              <span data-i18n="about.chipLoc">Damietta, Egypt</span>
+            </div>
+            <div class="info-chip">
+              <i class="fa-solid fa-envelope"></i>
+              <span>eslamelsharapasey1@gmail.com</span>
+            </div>
+            <div class="info-chip">
+              <i class="fa-solid fa-graduation-cap"></i>
+              <span data-i18n="about.chipUni">Faculty of AI, Delta Univ</span>
+            </div>
+          </div>
+
+          <div class="about-actions">
+            <button type="button" class="btn btn-purple" id="open-cv-btn">
+              <i class="fa-solid fa-file-lines"></i> <span data-i18n="about.downloadCv">View / Print CV</span>
+            </button>
+            <a href="#contact" class="btn btn-outline-purple">
+              <i class="fa-solid fa-paper-plane"></i> <span data-i18n="about.hireMe">Let's Connect</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Education Section -->
+  <section class="section education-section" id="education">
+    <div class="container">
+      <div class="section-title-wrap reveal">
+        <span class="section-badge" data-i18n="education.badge">ACADEMIC BACKGROUND</span>
+        <h2 class="section-title" data-i18n="education.title">Education</h2>
+        <div class="title-underline"></div>
+      </div>
+
+      <div class="timeline-container">
+        <!-- Item 1: Delta University -->
+        <div class="edu-card reveal">
+          <div class="edu-icon-circle">
+            <i class="fa-solid fa-building-columns"></i>
+          </div>
+          <div class="edu-content">
+            <div class="edu-date">
+              <i class="fa-regular fa-calendar"></i> 2023 - 2027
+            </div>
+            <h3 class="edu-title" data-i18n="education.u1Title">Faculty of Artificial Intelligence</h3>
+            <h4 class="edu-inst" data-i18n="education.u1Inst">Delta University for Science and Technology</h4>
+            <p class="edu-dept" data-i18n="education.u1Dept">B.Sc. in Artificial Intelligence</p>
+
+            <div class="edu-highlights">
+              <div class="highlight-title"><i class="fa-solid fa-star"></i> <span data-i18n="education.highlightsLabel">Key Highlights</span></div>
+              <ul class="highlight-list">
+                <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="education.u1H1">Core Focus: Machine Learning, Deep Neural Networks, Computer Vision, NLP &amp; Robotics.</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="education.u1H2">Advanced Linear Algebra, Probability, Statistics, Data Structures, and Optimization.</span></li>
+              </ul>
+            </div>
+
+            <div class="edu-badges">
+              <span class="edu-pill pill-purple" data-i18n="education.u1B1">Expected Graduation: 2027</span>
+              <span class="edu-pill pill-green" data-i18n="education.u1B2">Top Tier Performer</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2: Secondary School -->
+        <div class="edu-card reveal">
+          <div class="edu-icon-circle">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+          <div class="edu-content">
+            <div class="edu-date">
+              <i class="fa-regular fa-calendar"></i> 2020 - 2023
+            </div>
+            <h3 class="edu-title" data-i18n="education.u2Title">General Secondary Education</h3>
+            <h4 class="edu-inst" data-i18n="education.u2Inst">Damietta High School (Math &amp; Science)</h4>
+            <p class="edu-dept" data-i18n="education.u2Dept">Mathematical &amp; Scientific Track</p>
+
+            <div class="edu-highlights">
+              <div class="highlight-title"><i class="fa-solid fa-star"></i> <span data-i18n="education.highlightsLabel">Key Highlights</span></div>
+              <ul class="highlight-list">
+                <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="education.u2H1">Intensive focus on Advanced Mathematics, Physics, Calculus, and Logic.</span></li>
+              </ul>
+            </div>
+
+            <div class="edu-badges">
+              <span class="edu-pill pill-purple" data-i18n="education.u2B1">Excellent Grade</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Skills & Technologies Section -->
+  <section class="section skills-section" id="skills">
+    <div class="container">
+      <div class="section-title-wrap reveal">
+        <span class="section-badge" data-i18n="skills.badge">MY TECH STACK</span>
+        <h2 class="section-title" data-i18n="skills.title">Skills &amp; Technologies</h2>
+        <div class="title-underline"></div>
+      </div>
+
+      <div class="skills-block-grid">
+        <!-- Block 1: Programming Languages -->
+        <div class="skill-category-card reveal">
+          <h3 class="category-heading" data-i18n="skills.c1">Programming &amp; Core Languages</h3>
+          <div class="skill-icons-row">
+            <div class="tech-icon-box">
+              <i class="devicon-python-plain colored"></i>
+              <span>Python</span>
+            </div>
+            <div class="tech-icon-box">
+              <i class="devicon-cplusplus-plain colored"></i>
+              <span>C++</span>
+            </div>
+            <div class="tech-icon-box">
+              <i class="devicon-c-plain colored"></i>
+              <span>C</span>
+            </div>
+            <div class="tech-icon-box">
+              <i class="devicon-mysql-plain colored"></i>
+              <span>SQL</span>
+            </div>
+            <div class="tech-icon-box">
+              <i class="devicon-flask-original"></i>
+              <span>Flask</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Block 2: Machine Learning & Deep Learning -->
+        <div class="skill-category-card reveal">
+          <h3 class="category-heading" data-i18n="skills.c2">Machine Learning &amp; Deep Learning</h3>
+          <div class="skill-icons-row">
+            <div class="tech-icon-box">
+              <i class="devicon-pytorch-original colored"></i>
+              <span>PyTorch</span>
+            </div>
+            <div class="tech-icon-box">
+              <i class="devicon-tensorflow-original colored"></i>
+              <span>TensorFlow</span>
+            </div>
+            <div class="tech-icon-box">
+              <i class="devicon-keras-plain colored"></i>
+              <span>Keras</span>
+            </div>
+            <div class="tech-icon-box">
+              <i class="devicon-scikitlearn-plain colored"></i>
+              <span>Scikit-learn</span>
+            </div>
+            <div class="tech-icon-box">
+              <i class="fa-solid fa-bolt" style="color: #3b82f6;"></i>
+              <span>XGBoost</span>
+            </div>
+            <div class="tech-icon-box">
+              <i class="fa-solid fa-robot" style="color: #10b981;"></i>
+              <span>DistilBERT</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Block 3: Computer Vision & NLP -->
+        <div class="skill-category-card reveal">
+          <h3 class="category-heading" data-i18n="skills.c3">Computer Vision &amp; NLP</h3>
+          <div class="skill-icons-row">
+            <div class="tech-icon-box">
+              <i class="devicon-opencv-plain colored"></i>
+              <span>OpenCV</span>
+            </div>
+            <div class="tech-icon-box">
+              <i class="fa-solid fa-shield-halved" style="color: #06b6d4;"></i>
+              <span>Image Forgery</span>
+            </div>
+            <div class="tech-icon-box">
+              <i class="fa-solid fa-image" style="color: #a855f7;"></i>
+              <span>ConvNeXt / ResNet</span>
+            </div>
+            <div class="tech-icon-box">
+              <i class="fa-solid fa-headphones" style="color: #f59e0b;"></i>
+              <span>Audio Analysis</span>
+            </div>
+            <div class="tech-icon-box">
+              <i class="fa-solid fa-comment-dots" style="color: #3b82f6;"></i>
+              <span>NLP Pipelines</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Block 4: Data & BI -->
+        <div class="skill-category-card reveal">
+          <h3 class="category-heading" data-i18n="skills.c4">Data Analysis &amp; Visualization</h3>
+          <div class="skill-icons-row">
+            <div class="tech-icon-box">
+              <i class="devicon-pandas-plain colored"></i>
+              <span>Pandas</span>
+            </div>
+            <div class="tech-icon-box">
+              <i class="devicon-numpy-plain colored"></i>
+              <span>NumPy</span>
+            </div>
+            <div class="tech-icon-box">
+              <i class="fa-solid fa-chart-column" style="color: #f59e0b;"></i>
+              <span>Power BI</span>
+            </div>
+            <div class="tech-icon-box">
+              <i class="devicon-microsoftsqlserver-plain colored"></i>
+              <span>SQL Server</span>
+            </div>
+            <div class="tech-icon-box">
+              <i class="devicon-jupyter-plain colored"></i>
+              <span>Jupyter</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Block 5: Embedded Systems & IoT -->
+        <div class="skill-category-card reveal">
+          <h3 class="category-heading" data-i18n="skills.c5">Embedded Systems &amp; Hardware</h3>
+          <div class="skill-icons-row">
+            <div class="tech-icon-box">
+              <i class="devicon-arduino-plain colored"></i>
+              <span>Arduino</span>
+            </div>
+            <div class="tech-icon-box">
+              <i class="fa-solid fa-microchip" style="color: #ef4444;"></i>
+              <span>ESP32</span>
+            </div>
+            <div class="tech-icon-box">
+              <i class="fa-solid fa-temperature-half" style="color: #f59e0b;"></i>
+              <span>Sensors &amp; Actuators</span>
+            </div>
+            <div class="tech-icon-box">
+              <i class="fa-solid fa-gears" style="color: #8b5cf6;"></i>
+              <span>Servo Motors</span>
+            </div>
+            <div class="tech-icon-box">
+              <i class="devicon-git-plain colored"></i>
+              <span>Git &amp; GitHub</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Work Experience & Training Section -->
+  <section class="section experience-section" id="experience">
+    <div class="container">
+      <div class="section-title-wrap reveal">
+        <span class="section-badge" data-i18n="experience.badge">WHERE I'VE WORKED &amp; TRAINED</span>
+        <h2 class="section-title" data-i18n="experience.title">Work Experience &amp; Training</h2>
+        <div class="title-underline"></div>
+      </div>
+
+      <div class="cards-grid-3">
+        <!-- Card 1: NTI AI -->
+        <div class="exp-card reveal">
+          <div class="exp-card-header">
+            <div class="exp-logo-box">
+              <i class="fa-solid fa-brain"></i>
+            </div>
+            <div class="exp-meta-icons">
+              <span class="meta-tag"><i class="fa-solid fa-certificate"></i> NTI</span>
+            </div>
+          </div>
+          <h3 class="exp-role" data-i18n="experience.e1Role">Artificial Intelligence Trainee</h3>
+          <h4 class="exp-company" data-i18n="experience.e1Comp">National Telecommunication Institute (NTI)</h4>
+          <div class="exp-duration">
+            <i class="fa-regular fa-calendar"></i> <span data-i18n="experience.e1Dur">Professional AI Track</span>
+          </div>
+          <p class="exp-text" data-i18n="experience.e1Desc">
+            Comprehensive practical training in Python for AI, mathematical foundations (calculus, linear algebra), machine learning workflows, and practical deep learning model development on real-world datasets.
+          </p>
+          <button type="button" class="exp-link modal-trigger" data-modal-id="exp-nti">
+            <span data-i18n="experience.viewDetails">View Details</span> <i class="fa-solid fa-arrow-right rtl-flip"></i>
+          </button>
+        </div>
+
+        <!-- Card 2: CREATIVA & NTI Data Analysis -->
+        <div class="exp-card reveal">
+          <div class="exp-card-header">
+            <div class="exp-logo-box">
+              <i class="fa-solid fa-chart-pie"></i>
+            </div>
+            <div class="exp-meta-icons">
+              <span class="meta-tag"><i class="fa-solid fa-chart-line"></i> CREATIVA</span>
+            </div>
+          </div>
+          <h3 class="exp-role" data-i18n="experience.e2Role">Data Analysis Specialist</h3>
+          <h4 class="exp-company" data-i18n="experience.e2Comp">CREATIVA | National Telecommunication Institute</h4>
+          <div class="exp-duration">
+            <i class="fa-regular fa-calendar"></i> <span data-i18n="experience.e2Dur">Data Analytics Track</span>
+          </div>
+          <p class="exp-text" data-i18n="experience.e2Desc">
+            Extensive training in relational SQL querying, data cleaning, automated ETL pipelines, Exploratory Data Analysis (EDA), and interactive dashboard design to extract actionable business intelligence.
+          </p>
+          <button type="button" class="exp-link modal-trigger" data-modal-id="exp-creativa">
+            <span data-i18n="experience.viewDetails">View Details</span> <i class="fa-solid fa-arrow-right rtl-flip"></i>
+          </button>
+        </div>
+
+        <!-- Card 3: Embedded AI & IoT Systems -->
+        <div class="exp-card reveal">
+          <div class="exp-card-header">
+            <div class="exp-logo-box">
+              <i class="fa-solid fa-microchip"></i>
+            </div>
+            <div class="exp-meta-icons">
+              <span class="meta-tag"><i class="fa-solid fa-bolt"></i> IoT</span>
+            </div>
+          </div>
+          <h3 class="exp-role" data-i18n="experience.e3Role">Embedded Systems &amp; IoT Engineer</h3>
+          <h4 class="exp-company" data-i18n="experience.e3Comp">Smart Hardware &amp; Automation Lab</h4>
+          <div class="exp-duration">
+            <i class="fa-regular fa-calendar"></i> <span data-i18n="experience.e3Dur">Practical Projects</span>
+          </div>
+          <p class="exp-text" data-i18n="experience.e3Desc">
+            Designed and programmed asynchronous, non-blocking C++ microcontrollers (ESP32/Arduino) interfacing flame, thermal, ultrasonic, and infrared sensors with automated servo gates and emergency overrides.
+          </p>
+          <button type="button" class="exp-link modal-trigger" data-modal-id="exp-iot">
+            <span data-i18n="experience.viewDetails">View Details</span> <i class="fa-solid fa-arrow-right rtl-flip"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Offered Services Section -->
+  <section class="section services-section" id="services">
+    <div class="container">
+      <div class="section-title-wrap reveal">
+        <span class="section-badge" data-i18n="services.badge">WHAT I CAN DO FOR YOU</span>
+        <h2 class="section-title" data-i18n="services.title">Offered Services</h2>
+        <div class="title-underline"></div>
+      </div>
+
+      <div class="services-grid-3x2">
+        <!-- Service 1 -->
+        <div class="service-box reveal">
+          <div class="service-icon-wrap">
+            <i class="fa-solid fa-chart-line"></i>
+          </div>
+          <h3 class="service-name" data-i18n="services.s1Name">ML &amp; Fraud Detection Systems</h3>
+          <p class="service-desc" data-i18n="services.s1Desc">
+            Custom predictive machine learning models for fraud prevention, credit risk scoring, and customer classification with SMOTE imbalance handling.
+          </p>
+          <div class="service-foot">
+            <span class="service-stack-tag">XGBoost &bull; SMOTE</span>
+            <a href="#contact" class="service-cta" data-service="ML &amp; Fraud Detection Systems">
+              <span data-i18n="services.request">Request</span> <i class="fa-solid fa-arrow-right rtl-flip"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="service-box reveal">
+          <div class="service-icon-wrap">
+            <i class="fa-solid fa-shield-halved"></i>
+          </div>
+          <h3 class="service-name" data-i18n="services.s2Name">Computer Vision &amp; Forensics</h3>
+          <p class="service-desc" data-i18n="services.s2Desc">
+            Deep learning architectures for image forgery verification, manipulation localization, and face/object classification with ConvNeXt and ResNet.
+          </p>
+          <div class="service-foot">
+            <span class="service-stack-tag">PyTorch &bull; OpenCV</span>
+            <a href="#contact" class="service-cta" data-service="Computer Vision &amp; Forensics">
+              <span data-i18n="services.request">Request</span> <i class="fa-solid fa-arrow-right rtl-flip"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="service-box reveal">
+          <div class="service-icon-wrap">
+            <i class="fa-solid fa-robot"></i>
+          </div>
+          <h3 class="service-name" data-i18n="services.s3Name">NLP &amp; AI-Generated Text Detection</h3>
+          <p class="service-desc" data-i18n="services.s3Desc">
+            Linguistic perplexity pipelines, transformer fine-tuning (DistilBERT), and chatbot systems to analyze text and detect synthetic content.
+          </p>
+          <div class="service-foot">
+            <span class="service-stack-tag">DistilBERT &bull; LSTM</span>
+            <a href="#contact" class="service-cta" data-service="NLP &amp; AI-Generated Text Detection">
+              <span data-i18n="services.request">Request</span> <i class="fa-solid fa-arrow-right rtl-flip"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="service-box reveal">
+          <div class="service-icon-wrap">
+            <i class="fa-solid fa-chart-pie"></i>
+          </div>
+          <h3 class="service-name" data-i18n="services.s4Name">Data Analytics &amp; Dashboards</h3>
+          <p class="service-desc" data-i18n="services.s4Desc">
+            End-to-end data processing pipelines using SQL, Pandas, and interactive visual decision dashboards in Power BI and SQL Server.
+          </p>
+          <div class="service-foot">
+            <span class="service-stack-tag">SQL &bull; Power BI</span>
+            <a href="#contact" class="service-cta" data-service="Data Analytics &amp; Dashboards">
+              <span data-i18n="services.request">Request</span> <i class="fa-solid fa-arrow-right rtl-flip"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="service-box reveal">
+          <div class="service-icon-wrap">
+            <i class="fa-solid fa-server"></i>
+          </div>
+          <h3 class="service-name" data-i18n="services.s5Name">Model Deployment &amp; Flask APIs</h3>
+          <p class="service-desc" data-i18n="services.s5Desc">
+            Packaging models out of Jupyter notebooks into high-performance, lightweight Flask REST APIs ready for production web/mobile apps.
+          </p>
+          <div class="service-foot">
+            <span class="service-stack-tag">Flask &bull; REST API</span>
+            <a href="#contact" class="service-cta" data-service="Model Deployment &amp; Flask APIs">
+              <span data-i18n="services.request">Request</span> <i class="fa-solid fa-arrow-right rtl-flip"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Service 6 -->
+        <div class="service-box reveal">
+          <div class="service-icon-wrap">
+            <i class="fa-solid fa-microchip"></i>
+          </div>
+          <h3 class="service-name" data-i18n="services.s6Name">Smart IoT &amp; Hardware Automation</h3>
+          <p class="service-desc" data-i18n="services.s6Desc">
+            ESP32 and Arduino firmware in Embedded C++ with real-time multi-sensor telemetry, servo motor control, and automated emergency safety loops.
+          </p>
+          <div class="service-foot">
+            <span class="service-stack-tag">ESP32 &bull; C++</span>
+            <a href="#contact" class="service-cta" data-service="Smart IoT &amp; Hardware Automation">
+              <span data-i18n="services.request">Request</span> <i class="fa-solid fa-arrow-right rtl-flip"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Projects Section -->
+  <section class="section projects-section" id="projects">
+    <div class="container">
+      <div class="section-title-wrap reveal">
+        <span class="section-badge" data-i18n="projects.badge">PORTFOLIO</span>
+        <h2 class="section-title" data-i18n="projects.title">Projects</h2>
+        <div class="title-underline"></div>
+      </div>
+
+      <div class="projects-grid-4">
+        <!-- Project 1: AI Forgery -->
+        <div class="p-card reveal">
+          <div class="p-banner p-banner-cyan modal-trigger" data-modal-id="proj-forgery" role="button" tabindex="0" aria-label="View Deepfake Detection Platform details">
+            <img src="assets/project-deepfake.jpg" alt="Deepfake Detection Platform" class="p-banner-img" loading="lazy" />
+            <span class="p-banner-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+          </div>
+          <div class="p-body">
+            <h3 class="p-title" data-i18n="projects.p1Title">AI-Powered Forgery &amp; Synthetic Content Detection</h3>
+            <span class="p-category" data-i18n="projects.p1Cat">AI [CV &amp; NLP &amp; Audio]</span>
+            <div class="p-tags">
+              <span>Python</span>
+              <span>PyTorch</span>
+              <span>DistilBERT</span>
+              <span>EfficientNet</span>
+              <span>Flask</span>
+            </div>
+            <ul class="p-highlights">
+              <li data-i18n="projects.p1H1">Unified platform detecting manipulated images, synthetic audio, and AI-generated text.</li>
+              <li data-i18n="projects.p1H2">Benchmarked EfficientNet-B0, ResNet50, and ConvNeXt-Tiny architectures.</li>
+              <li data-i18n="projects.p1H3">Fine-tuned DistilBERT and LSTM with Attention for NLP verification.</li>
+            </ul>
+            <div class="p-actions">
+              <button type="button" class="p-btn-live modal-trigger" data-modal-id="proj-forgery">
+                <i class="fa-solid fa-circle-info"></i> <span data-i18n="projects.demoInfo">Project Details</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Fraud Detection -->
+        <div class="p-card reveal">
+          <div class="p-banner p-banner-emerald modal-trigger" data-modal-id="proj-fraud" role="button" tabindex="0" aria-label="View Financial Risk Management System details">
+            <img src="assets/project-fraud.jpg" alt="Bank Financial Risk Management System" class="p-banner-img contain-fit" loading="lazy" />
+            <span class="p-banner-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+          </div>
+          <div class="p-body">
+            <h3 class="p-title" data-i18n="projects.p2Title">Financial Fraud Detection &amp; Risk Scoring System</h3>
+            <span class="p-category" data-i18n="projects.p2Cat">FinTech [ML &amp; Big Data]</span>
+            <div class="p-tags">
+              <span>Python</span>
+              <span>Scikit-learn</span>
+              <span>XGBoost</span>
+              <span>SMOTE</span>
+            </div>
+            <ul class="p-highlights">
+              <li data-i18n="projects.p2H1">Trained and validated models on 50,000+ transactions with ~90% accuracy.</li>
+              <li data-i18n="projects.p2H2">Solved extreme class imbalance with SMOTE resampling.</li>
+              <li data-i18n="projects.p2H3">Built loan default forecast module with engineered financial ratios.</li>
+            </ul>
+            <div class="p-actions">
+              <button type="button" class="p-btn-live modal-trigger" data-modal-id="proj-fraud">
+                <i class="fa-solid fa-circle-info"></i> <span data-i18n="projects.demoInfo">Project Details</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Smart Parking IoT -->
+        <div class="p-card reveal">
+          <div class="p-banner p-banner-purple modal-trigger" data-modal-id="proj-parking" role="button" tabindex="0" aria-label="View Smart Parking System details">
+            <img src="assets/project-parking.jpg" alt="Smart Parking System" class="p-banner-img" loading="lazy" />
+            <span class="p-banner-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+          </div>
+          <div class="p-body">
+            <h3 class="p-title" data-i18n="projects.p3Title">Smart Parking System (IoT prototype)</h3>
+            <span class="p-category" data-i18n="projects.p3Cat">Embedded [IoT &amp; Automation]</span>
+            <div class="p-tags">
+              <span>ESP32</span>
+              <span>Embedded C++</span>
+              <span>IR &amp; Flame Sensors</span>
+              <span>Servos</span>
+            </div>
+            <ul class="p-highlights">
+              <li data-i18n="projects.p3H1">Real-time slot occupancy tracking with automatic gate barrier actuation.</li>
+              <li data-i18n="projects.p3H2">Emergency mode opens the exit gates on a flame or heat reading, as demonstrated on the prototype.</li>
+              <li data-i18n="projects.p3H3">Strictly non-blocking asynchronous C++ state machine architecture.</li>
+            </ul>
+            <div class="p-actions">
+              <button type="button" class="p-btn-live modal-trigger" data-modal-id="proj-parking">
+                <i class="fa-solid fa-circle-info"></i> <span data-i18n="projects.demoInfo">Project Details</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <!-- Project 4: Smart Academic Advisor -->
+        <!-- NOTE: placeholder cover art generated to match the other cards.
+             Replace assets/project-advisor.jpg with a real screenshot when available;
+             keep the 3:2 aspect ratio so the card row stays even. -->
+        <div class="p-card reveal">
+          <div class="p-banner p-banner-indigo modal-trigger" data-modal-id="proj-advisor" role="button" tabindex="0" aria-label="View Smart Academic Advisor details">
+            <img src="assets/project-advisor.jpg" alt="Smart Academic Advisor" class="p-banner-img" loading="lazy" />
+            <span class="p-banner-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+          </div>
+          <div class="p-body">
+            <h3 class="p-title" data-i18n="projects.p4Title">Smart Academic Advisor</h3>
+            <span class="p-category" data-i18n="projects.p4Cat">Machine Learning [EdTech]</span>
+            <div class="p-tags">
+              <span>Python</span>
+              <span>Random Forest</span>
+              <span>scikit-learn</span>
+              <span>Flask</span>
+            </div>
+            <ul class="p-highlights">
+              <li data-i18n="projects.p4H1">Random Forest classifier that recommends the best-fit track: AI, Cybersecurity, or Bioinformatics.</li>
+              <li data-i18n="projects.p4H2">Course information and study plans organized across eight semesters.</li>
+              <li data-i18n="projects.p4H3">Chatbot-style guidance that answers student questions about tracks and courses.</li>
+            </ul>
+            <div class="p-actions">
+              <button type="button" class="p-btn-live modal-trigger" data-modal-id="proj-advisor">
+                <i class="fa-solid fa-circle-info"></i> <span data-i18n="projects.demoInfo">Project Details</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Achievements Section -->
+  <section class="section achievements-section" id="achievements">
+    <div class="container">
+      <div class="section-title-wrap reveal">
+        <span class="section-badge" data-i18n="achievements.badge">MILESTONES &amp; HONORS</span>
+        <h2 class="section-title" data-i18n="achievements.title">Achievements</h2>
+        <div class="title-underline"></div>
+      </div>
+
+      <div class="achievements-grid-4">
+        <!-- Ach 1 -->
+        <div class="ach-card reveal">
+          <div class="ach-img-box ach-grad-1">
+            <i class="fa-solid fa-award ach-icon-main"></i>
+          </div>
+          <div class="ach-body">
+            <h3 class="ach-title" data-i18n="achievements.a1Title">NTI AI Excellence Award</h3>
+            <p class="ach-desc" data-i18n="achievements.a1Desc">
+              Successfully completed rigorous National Telecommunication Institute (NTI) Artificial Intelligence program with distinction in model building.
+            </p>
+            <div class="ach-date">2024</div>
+          </div>
+        </div>
+
+        <!-- Ach 2 -->
+        <div class="ach-card reveal">
+          <div class="ach-img-box ach-grad-2">
+            <i class="fa-solid fa-chart-column ach-icon-main"></i>
+          </div>
+          <div class="ach-body">
+            <h3 class="ach-title" data-i18n="achievements.a2Title">CREATIVA Data Certification</h3>
+            <p class="ach-desc" data-i18n="achievements.a2Desc">
+              Accredited by CREATIVA &amp; NTI for advanced SQL data warehousing, business intelligence, and dynamic analytical dashboards.
+            </p>
+            <div class="ach-date">2024</div>
+          </div>
+        </div>
+
+        <!-- Ach 3 -->
+        <div class="ach-card reveal">
+          <div class="ach-img-box ach-grad-3">
+            <i class="fa-solid fa-microchip ach-icon-main"></i>
+          </div>
+          <div class="ach-body">
+            <h3 class="ach-title" data-i18n="achievements.a3Title">Smart Hardware Innovation</h3>
+            <p class="ach-desc" data-i18n="achievements.a3Desc">
+              Engineered and presented an emergency-safe ESP32 IoT system incorporating non-blocking real-time safety automation loops.
+            </p>
+            <div class="ach-date">2025</div>
+          </div>
+        </div>
+
+        <!-- Ach 4 -->
+        <div class="ach-card reveal">
+          <div class="ach-img-box ach-grad-4">
+            <i class="fa-solid fa-graduation-cap ach-icon-main"></i>
+          </div>
+          <div class="ach-body">
+            <h3 class="ach-title" data-i18n="achievements.a4Title">Faculty of AI Academic Honors</h3>
+            <p class="ach-desc" data-i18n="achievements.a4Desc">
+              Consistent top academic performance across foundational and advanced artificial intelligence coursework.
+            </p>
+            <div class="ach-date" data-i18n="achievements.a4Date">Expected 2027</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Contact Section ("Let's Work Together") -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-title-wrap reveal">
+        <span class="section-badge" data-i18n="contact.badge">GET IN TOUCH</span>
+        <h2 class="section-title" data-i18n="contact.title">Let's Work Together</h2>
+        <div class="title-underline"></div>
+      </div>
+
+      <div class="contact-grid-2">
+        <!-- Left: Info -->
+        <div class="contact-left reveal">
+          <h3 class="contact-headline" data-i18n="contact.headline">Let's talk about your project</h3>
+          <p class="contact-subtext" data-i18n="contact.subtext">
+            Feel free to reach out. I'm always open to discussing new machine learning projects, deep learning systems, creative engineering ideas, or opportunities to be part of your vision.
+          </p>
+
+          <div class="contact-methods-stack">
+            <!-- Email -->
+            <a href="mailto:eslamelsharapasey1@gmail.com" class="c-method-card">
+              <div class="c-method-icon icon-purple">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div class="c-method-text">
+                <span class="c-method-title" data-i18n="contact.emailLabel">Email</span>
+                <span class="c-method-val">eslamelsharapasey1@gmail.com</span>
+              </div>
+            </a>
+
+            <!-- WhatsApp -->
+            <a href="https://wa.me/201096751687" target="_blank" rel="noopener noreferrer" class="c-method-card">
+              <div class="c-method-icon icon-green">
+                <i class="fa-brands fa-whatsapp"></i>
+              </div>
+              <div class="c-method-text">
+                <span class="c-method-title" data-i18n="contact.waLabel">WhatsApp</span>
+                <span class="c-method-val" dir="ltr">+20 109 675 1687</span>
+              </div>
+            </a>
+
+            <!-- LinkedIn -->
+            <a href="https://linkedin.com/in/eslam-elsharapasey-1a6a94365" target="_blank" rel="noopener noreferrer" class="c-method-card">
+              <div class="c-method-icon icon-blue">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </div>
+              <div class="c-method-text">
+                <span class="c-method-title">LinkedIn</span>
+                <span class="c-method-val">Eslam Halim</span>
+              </div>
+            </a>
+
+            <!-- GitHub -->
+            <a href="https://github.com/EslamHalim20" target="_blank" rel="noopener noreferrer" class="c-method-card">
+              <div class="c-method-icon icon-dark">
+                <i class="fa-brands fa-github"></i>
+              </div>
+              <div class="c-method-text">
+                <span class="c-method-title">GitHub</span>
+                <span class="c-method-val">EslamHalim20</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Sleek Form -->
+        <div class="contact-right reveal">
+          <form class="contact-form" id="contact-form">
+            <div class="form-row">
+              <input type="text" id="name" name="name" class="y-input" placeholder="Your Name" data-i18n-placeholder="contact.phName" required />
+            </div>
+
+            <div class="form-row">
+              <input type="email" id="email" name="email" class="y-input" placeholder="Your Email" data-i18n-placeholder="contact.phEmail" required />
+            </div>
+
+            <div class="form-row">
+              <input type="text" id="subject" name="subject" class="y-input" placeholder="Subject" data-i18n-placeholder="contact.phSubject" required />
+            </div>
+
+            <div class="form-row">
+              <textarea id="message" name="message" class="y-input" rows="5" placeholder="Your Message" data-i18n-placeholder="contact.phMsg" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-purple btn-block" id="submit-btn">
+              <span data-i18n="contact.sendBtn">Send Message</span> <i class="fa-solid fa-paper-plane"></i>
+            </button>
+            <div class="form-msg" id="form-msg" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-left">
+        <span class="footer-logo">&lt;EH /&gt;</span>
+        <p data-i18n="footer.copy">&copy; 2026 Eslam Halim Elsharapasey. All rights reserved.</p>
+      </div>
+      <div class="footer-socials">
+        <a href="https://github.com/EslamHalim20" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://linkedin.com/in/eslam-elsharapasey-1a6a94365" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://wa.me/201096751687" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Scroll To Top Button -->
+  <a href="#home" class="scroll-top-btn" id="scroll-top-btn" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </a>
+
+  <!-- Reusable Details Modal (Projects & Experience) -->
+  <div class="modal-backdrop" id="info-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close-btn" id="modal-close" aria-label="Close">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <span class="modal-badge" id="modal-badge"></span>
+      <h3 class="modal-title" id="modal-title"></h3>
+      <p class="modal-subtitle" id="modal-subtitle"></p>
+      <div class="modal-tags" id="modal-tags"></div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-footer" id="modal-footer"></div>
+    </div>
+  </div>
+
+  <!-- Interactive Printable CV Modal -->
+  <div class="modal-backdrop" id="cv-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="cv-title">
+    <div class="modal-dialog modal-dialog-lg">
+      <div class="cv-toolbar no-print">
+        <span class="modal-badge" id="cv-title" data-i18n="cv.previewBadge">CURRICULUM VITAE</span>
+        <div class="cv-toolbar-actions">
+          <a class="btn btn-outline-purple btn-sm" href="assets/Eslam_Elsharapasey_CV.pdf" download>
+            <i class="fa-solid fa-file-arrow-down"></i> <span data-i18n="cv.downloadBtn">Download PDF</span>
+          </a>
+          <button type="button" class="btn btn-purple btn-sm" id="print-cv-btn">
+            <i class="fa-solid fa-print"></i> <span data-i18n="cv.printBtn">Print / Save PDF</span>
+          </button>
+          <button type="button" class="modal-close-btn static-close" id="cv-close" aria-label="Close CV">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="cv-sheet">
+        <div class="cv-header">
+          <img src="assets/hero-photo.jpg" alt="Eslam Halim" class="cv-avatar" />
+          <div>
+            <h2>Eslam Halim Elsharapasey</h2>
+            <p class="cv-role">AI Engineer &amp; Machine Learning Specialist</p>
+            <p class="cv-meta">
+              Damietta, Egypt &bull; eslamelsharapasey1@gmail.com &bull; +20 109 675 1687
+            </p>
+          </div>
+        </div>
+
+        <div class="cv-section">
+          <h4>Summary</h4>
+          <p>
+            Final-year Artificial Intelligence student at Delta University for Science and Technology specializing in end-to-end Machine Learning, Deep Learning (CV/NLP), Data Analytics, Flask API deployment, and Embedded IoT (ESP32/C++).
+          </p>
+        </div>
+
+        <div class="cv-section">
+          <h4>Education</h4>
+          <p><strong>B.Sc. in Artificial Intelligence</strong> — Delta University for Science and Technology (2023 – 2027)</p>
+        </div>
+
+        <div class="cv-section">
+          <h4>Key Projects</h4>
+          <ul>
+            <li><strong>AI Forgery &amp; Synthetic Content Detection:</strong> Tri-modal verification (PyTorch, EfficientNet, ConvNeXt, DistilBERT, Flask).</li>
+            <li><strong>Financial Fraud Detection &amp; Risk Scoring:</strong> Trained on 50,000+ transactions (~90% accuracy) using XGBoost &amp; SMOTE.</li>
+            <li><strong>Smart Parking System (IoT prototype):</strong> Asynchronous non-blocking ESP32 Embedded C++ state machine.</li>
+          </ul>
+        </div>
+
+        <div class="cv-section">
+          <h4>Training</h4>
+          <ul>
+            <li><strong>NTI:</strong> Artificial Intelligence Track — Python, Math Foundations, ML &amp; Deep Learning.</li>
+            <li><strong>CREATIVA &amp; NTI:</strong> Data Analysis Track — SQL, ETL, EDA &amp; Power BI Dashboards.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+  <script>
+    /* safety net: never leave sections hidden if the reveal observer never fires */
+    window.addEventListener('load', function () {
+      window.setTimeout(function () {
+        document.querySelectorAll('.reveal:not(.active)').forEach(function (el) { el.classList.add('active'); });
+      }, 1500);
+    });
+  </script>
+</body>
+</html>
